@@ -166,57 +166,37 @@
 
       <line x1="20" y1="36" x2="600" y2="36" stroke="#1e293b" stroke-width="1" />
 
-      <!-- Neofetch Telemetry Data -->
-      <g transform="translate(20, 56)" class="term-font" font-size="12">
-        <!-- Entry 1: OS -->
+      <!-- Neofetch Telemetry Data (Clean Fixed Column Alignment) -->
+      <g transform="translate(20, 56)" class="term-font" font-size="11.5">
         <text x="0" y="0" font-weight="700" fill="#00f5ff">OS</text>
-        <text x="145" y="0" fill="#475569">...................</text>
-        <text x="235" y="0" font-weight="600" fill="#f8fafc">StraxonOS 2026.4 LTS (x86_64 Sovereign Linux)</text>
+        <text x="155" y="0" font-weight="600" fill="#f8fafc">StraxonOS 2026.12 Sovereign Linux Runtime</text>
 
-        <!-- Entry 2: Architect -->
         <text x="0" y="20" font-weight="700" fill="#00f5ff">Architect</text>
-        <text x="145" y="20" fill="#64748b">............</text>
-        <text x="235" y="20" font-weight="700" fill="#38bdf8">Swaraj Panti <tspan fill="#94a3b8" font-weight="500">[Founder &amp; Principal Systems Architect]</tspan></text>
+        <text x="155" y="20" font-weight="700" fill="#38bdf8">Swaraj Panti <tspan fill="#94a3b8" font-weight="500">[Founder &amp; Lead Systems Architect]</tspan></text>
 
-        <!-- Entry 3: Security EdTech -->
-        <text x="0" y="40" font-weight="700" fill="#00f5ff">Security EdTech</text>
-        <text x="145" y="40" fill="#64748b">....</text>
-        <text x="235" y="40" font-weight="700" fill="#10b981">KshatraCode <tspan fill="#cbd5e1" font-weight="500">[Hardware Device DRM &amp; Anti-Piracy]</tspan></text>
+        <text x="0" y="40" font-weight="700" fill="#00f5ff">New Flagships</text>
+        <text x="155" y="40" font-weight="700" fill="#00ff9d">Genesis Architect <tspan fill="#94a3b8" font-weight="500">•</tspan> <tspan fill="#fbbf24">CodeForge 8-in-1 IDE</tspan></text>
 
-        <!-- Entry 4: Flagship Platform -->
-        <text x="0" y="60" font-weight="700" fill="#00f5ff">Flagship Platform</text>
-        <text x="145" y="60" fill="#64748b">....</text>
-        <text x="235" y="60" font-weight="700" fill="#c084fc">www.straxon.online <tspan fill="#94a3b8" font-weight="500">[Spatial 3D CAD &amp; AI Swarms]</tspan></text>
+        <text x="0" y="60" font-weight="700" fill="#00f5ff">Web3D + AR</text>
+        <text x="155" y="60" font-weight="700" fill="#c084fc">Furnitures &amp; Vriksha <tspan fill="#94a3b8" font-weight="500">[WebGL r186 + 1:1 WebXR AR]</tspan></text>
 
-        <!-- Entry 5: Core Arsenal -->
-        <text x="0" y="80" font-weight="700" fill="#00f5ff">Core Stack</text>
-        <text x="145" y="80" fill="#64748b">............</text>
-        <text x="235" y="80" font-weight="600" fill="#e2e8f0">TypeScript 5.8 • React 19 • Three.js • WebGPU • Cloudflare</text>
+        <text x="0" y="80" font-weight="700" fill="#00f5ff">Security DRM</text>
+        <text x="155" y="80" font-weight="700" fill="#10b981">KshatraCode <tspan fill="#cbd5e1" font-weight="500">[Device Fingerprinting &amp; Stego]</tspan></text>
 
-        <!-- Entry 6: Cyber Defense -->
-        <text x="0" y="100" font-weight="700" fill="#00f5ff">Security Mesh</text>
-        <text x="145" y="100" fill="#64748b">.........</text>
-        <text x="235" y="100" font-weight="600" fill="#e2e8f0">Zero-Trust mTLS • Anti-Tamper DRM • Isolation Forest EDR</text>
+        <text x="0" y="100" font-weight="700" fill="#00f5ff">Core Stack</text>
+        <text x="155" y="100" font-weight="600" fill="#e2e8f0">TypeScript 5 • React 18 • Python • FastAPI • Postgres</text>
 
-        <!-- Entry 7: Academic Pedigree -->
-        <text x="0" y="120" font-weight="700" fill="#00f5ff">Education</text>
-        <text x="145" y="120" fill="#64748b">............</text>
-        <text x="235" y="120" font-weight="600" fill="#cbd5e1">BCA Graduate (2021–2024) • Systems &amp; Security</text>
+        <text x="0" y="120" font-weight="700" fill="#00f5ff">Browser Runtimes</text>
+        <text x="155" y="120" font-weight="600" fill="#cbd5e1">Dedicated Web Workers • Web Crypto • SQL AST • PWA</text>
 
-        <!-- Entry 8: Verified Client Reputation -->
-        <text x="0" y="140" font-weight="700" fill="#00f5ff">Verified Reviews</text>
-        <text x="145" y="140" fill="#64748b">.....</text>
-        <text x="235" y="140" font-weight="800" fill="#fbbf24">5.0 ★ (48+ Verified Client Reviews on Google)</text>
+        <text x="0" y="140" font-weight="700" fill="#00f5ff">Client Proof</text>
+        <text x="155" y="140" font-weight="800" fill="#fbbf24">5.0 ★ Verified Rating (48+ Google Reviews)</text>
 
-        <!-- Entry 9: Performance Benchmarks -->
-        <text x="0" y="160" font-weight="700" fill="#00f5ff">Performance SLA</text>
-        <text x="145" y="160" fill="#64748b">......</text>
-        <text x="235" y="160" font-weight="700" fill="#34d399">Locked 60 FPS (3D) • &lt; 40ms Edge Latency • 99.99% Uptime</text>
+        <text x="0" y="160" font-weight="700" fill="#00f5ff">Delivery SLA</text>
+        <text x="155" y="160" font-weight="700" fill="#34d399">&lt; 40ms Edge RTT • 99.99% SLA • 112/112 Vitest Pass</text>
 
-        <!-- Entry 10: Client Availability -->
         <text x="0" y="180" font-weight="700" fill="#00f5ff">Availability</text>
-        <text x="145" y="180" fill="#64748b">.........</text>
-        <text x="235" y="180" font-weight="800" fill="#00f5ff">🟢 Open for Enterprise Contracts, Advisory &amp; 0-to-1 Builds</text>
+        <text x="155" y="180" font-weight="800" fill="#00f5ff">● Open for Enterprise Builds, MVPs &amp; CTO Advisory</text>
       </g>
 
       <!-- Second Terminal Command Line (Interactive Quick-Connect) -->

@@ -68,14 +68,14 @@
     <!-- Meter -->
     <rect x="12" y="34" width="200" height="4" rx="2" fill="#0e1f3a" />
     <rect x="12" y="34" width="192" height="4" rx="2" fill="url(#cyanLine)" filter="url(#subtleGlow)" />
-    <!-- Tech List -->
-    <g transform="translate(12, 54)">
-      <text x="0" y="14" class="tag-font" fill="#cbd5e1">• Three.js (WebGL 2.0 / WebGPU)</text>
-      <text x="0" y="34" class="tag-font" fill="#cbd5e1">• React Three Fiber (R3F)</text>
-      <text x="0" y="54" class="tag-font" fill="#cbd5e1">• GLSL Procedural Shaders</text>
-      <text x="0" y="74" class="tag-font" fill="#cbd5e1">• Parametric 3D CAD Engines</text>
-      <text x="0" y="94" class="mono-font" font-size="10" font-weight="700" fill="#00f5ff">LEVEL: 96% // MASTERY</text>
-    </g>
+      <!-- Tech List -->
+      <g transform="translate(12, 54)">
+        <text x="0" y="14" class="tag-font" fill="#cbd5e1">• Three.js WebGL r186 + WebXR</text>
+        <text x="0" y="34" class="tag-font" fill="#cbd5e1">• 1:1 AR Room Placement Studio</text>
+        <text x="0" y="54" class="tag-font" fill="#cbd5e1">• GLSL Shaders &amp; 2D BOM CAD</text>
+        <text x="0" y="74" class="tag-font" fill="#cbd5e1">• Locked 60 FPS GPU Viewports</text>
+        <text x="0" y="94" class="mono-font" font-size="10" font-weight="700" fill="#00f5ff">LEVEL: 96% // SPATIAL</text>
+      </g>
   </g>
 
   <!-- COLUMN 2: Full-Stack SaaS & Edge -->
@@ -89,10 +89,10 @@
     <rect x="12" y="34" width="196" height="4" rx="2" fill="url(#greenLine)" filter="url(#subtleGlow)" />
     <!-- Tech List -->
     <g transform="translate(12, 54)">
-      <text x="0" y="14" class="tag-font" fill="#cbd5e1">• TypeScript 5.8 &amp; React 19</text>
-      <text x="0" y="34" class="tag-font" fill="#cbd5e1">• Next.js 15 &amp; TanStack</text>
-      <text x="0" y="54" class="tag-font" fill="#cbd5e1">• Cloudflare Edge Workers</text>
-      <text x="0" y="74" class="tag-font" fill="#cbd5e1">• PostgreSQL, Supabase, Redis</text>
+      <text x="0" y="14" class="tag-font" fill="#cbd5e1">• TypeScript 5, React 18 &amp; Next.js</text>
+      <text x="0" y="34" class="tag-font" fill="#cbd5e1">• Genesis DAG + Terraform / SQL</text>
+      <text x="0" y="54" class="tag-font" fill="#cbd5e1">• Web Worker + Python Sandbox</text>
+      <text x="0" y="74" class="tag-font" fill="#cbd5e1">• PostgreSQL RLS, Redis &amp; Edge</text>
       <text x="0" y="94" class="mono-font" font-size="10" font-weight="700" fill="#34d399">LEVEL: 98% // ARCHITECT</text>
     </g>
   </g>

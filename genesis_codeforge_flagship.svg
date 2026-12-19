@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="100%" height="auto" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <linearGradient id="gcBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712" />
+      <stop offset="50%" stop-color="#071127" />
+      <stop offset="100%" stop-color="#040816" />
+    </linearGradient>
+    <linearGradient id="gcPanel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c1936" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#060d1f" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="gcBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5ff" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+    <linearGradient id="gcFlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5ff" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <filter id="gcGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes gcBlink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    @keyframes gcFlowDash {
+      0% { stroke-dashoffset: 36; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes gcScan {
+      0% { transform: translateY(0px); opacity: 0.12; }
+      50% { opacity: 0.4; }
+      100% { transform: translateY(340px); opacity: 0.12; }
+    }
+    .gc-dot { animation: gcBlink 1.8s ease-in-out infinite; }
+    .gc-dash { stroke-dasharray: 6 6; animation: gcFlowDash 1.6s linear infinite; }
+    .gc-scan { animation: gcScan 5.5s linear infinite; }
+    .gc-title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-weight: 900; }
+    .gc-mono { font-family: 'JetBrains Mono', 'Fira Code', monospace; }
+  </style>
+
+  <!-- Outer Shell -->
+  <rect x="2" y="2" width="996" height="336" rx="16" fill="url(#gcBg)" stroke="url(#gcBorder)" stroke-width="1.8" />
+  <line x1="2" y1="2" x2="998" y2="2" stroke="#00f5ff" stroke-width="1" class="gc-scan" opacity="0.25" />
+
+  <!-- Corner HUD Reticles -->
+  <path d="M 14 30 L 14 14 L 30 14" fill="none" stroke="#00f5ff" stroke-width="2" />
+  <path d="M 986 30 L 986 14 L 970 14" fill="none" stroke="#a855f7" stroke-width="2" />
+  <path d="M 14 310 L 14 326 L 30 326" fill="none" stroke="#a855f7" stroke-width="2" />
+  <path d="M 986 310 L 986 326 L 970 326" fill="none" stroke="#10b981" stroke-width="2" />
+
+  <!-- Top Header Strip -->
+  <circle cx="30" cy="28" r="4.5" fill="#00f5ff" class="gc-dot" />
+  <text x="44" y="32" class="gc-mono" font-size="11.5" font-weight="800" letter-spacing="1.4px" fill="#00f5ff">
+    EXCLUSIVE CLIENT PLATFORMS // INTERACTIVE LIVE ENGINES AT STRAXON.ONLINE
+  </text>
+  <text x="970" y="32" text-anchor="end" class="gc-mono" font-size="10.5" font-weight="700" fill="#10b981">
+    ZERO-SERVER WEBASSEMBLY &amp; WORKERS
+  </text>
+  <line x1="20" y1="44" x2="980" y2="44" stroke="#1e293b" stroke-width="1.2" />
+
+  <!-- ======================================================================= -->
+  <!-- LEFT CARD: STRAXON GENESIS STUDIO (/genesis)                            -->
+  <!-- ======================================================================= -->
+  <g transform="translate(20, 56)">
+    <rect width="470" height="266" rx="12" fill="url(#gcPanel)" stroke="#0e3a5f" stroke-width="1.4" />
+
+    <!-- Badge & Title -->
+    <rect x="16" y="14" width="166" height="20" rx="10" fill="#00f5ff" fill-opacity="0.14" stroke="#00f5ff" stroke-opacity="0.45" stroke-width="1" />
+    <text x="26" y="27.5" class="gc-mono" font-size="9.5" font-weight="800" fill="#00f5ff">STRAXON GENESIS // /genesis</text>
+    <text x="454" y="28" text-anchor="end" class="gc-mono" font-size="9.5" font-weight="700" fill="#10b981">● 99.99% SLA</text>
+
+    <text x="16" y="56" class="gc-title" font-size="17" fill="#f8fafc">Visual System Architect &amp; Chaos Engine</text>
+    <text x="16" y="74" class="gc-mono" font-size="10" fill="#94a3b8">Drag DAG nodes • Inject 10x/DDoS spikes • Export Terraform &amp; SOW</text>
+
+    <!-- Interactive Animated DAG Mini-Canvas -->
+    <g transform="translate(16, 86)">
+      <rect width="438" height="120" rx="10" fill="#040814" stroke="#1e3a5f" stroke-width="1" />
+
+      <!-- Directed Graph Bezier Edges + Packet Pulses -->
+      <path id="dagEdge1" d="M 102 36 C 132 36, 144 36, 174 36" fill="none" stroke="url(#gcFlow)" stroke-width="2" class="gc-dash" />
+      <path id="dagEdge2" d="M 102 82 C 132 82, 144 82, 174 82" fill="none" stroke="#10b981" stroke-width="2" class="gc-dash" />
+      <path id="dagEdge3" d="M 272 36 C 300 36, 308 58, 336 58" fill="none" stroke="url(#gcFlow)" stroke-width="2" class="gc-dash" />
+      <path id="dagEdge4" d="M 272 82 C 300 82, 308 58, 336 58" fill="none" stroke="#a855f7" stroke-width="2" class="gc-dash" />
+
+      <!-- Animated Telemetry Packets -->
+      <circle r="3.5" fill="#00f5ff" filter="url(#gcGlow)">
+        <animateMotion dur="1.7s" repeatCount="indefinite" path="M 102 36 C 132 36, 144 36, 174 36" />
+      </circle>
+      <circle r="3.5" fill="#10b981" filter="url(#gcGlow)">
+        <animateMotion dur="1.9s" repeatCount="indefinite" path="M 102 82 C 132 82, 144 82, 174 82" />
+      </circle>
+      <circle r="3.5" fill="#c084fc" filter="url(#gcGlow)">
+        <animateMotion dur="1.5s" repeatCount="indefinite" path="M 272 36 C 300 36, 308 58, 336 58" />
+      </circle>
+
+      <!-- Nodes -->
+      <rect x="14" y="20" width="88" height="32" rx="6" fill="#0b1d3d" stroke="#00f5ff" stroke-width="1.2" />
+      <text x="58" y="34" text-anchor="middle" class="gc-mono" font-size="9" font-weight="800" fill="#00f5ff">Anycast Edge</text>
+      <text x="58" y="46" text-anchor="middle" class="gc-mono" font-size="8" fill="#cbd5e1">4ms TTFB</text>
+
+      <rect x="14" y="66" width="88" height="32" rx="6" fill="#0b1d3d" stroke="#f59e0b" stroke-width="1.2" />
+      <text x="58" y="80" text-anchor="middle" class="gc-mono" font-size="9" font-weight="800" fill="#fbbf24">WAF + mTLS</text>
+      <text x="58" y="92" text-anchor="middle" class="gc-mono" font-size="8" fill="#cbd5e1">Zero-Trust</text>
+
+      <rect x="174" y="20" width="98" height="32" rx="6" fill="#0b1d3d" stroke="#a855f7" stroke-width="1.2" />
+      <text x="223" y="34" text-anchor="middle" class="gc-mono" font-size="9" font-weight="800" fill="#c084fc">WebXR + SSR</text>
+      <text x="223" y="46" text-anchor="middle" class="gc-mono" font-size="8" fill="#cbd5e1">WebGL r186</text>
+
+      <rect x="174" y="66" width="98" height="32" rx="6" fill="#0b1d3d" stroke="#10b981" stroke-width="1.2" />
+      <text x="223" y="80" text-anchor="middle" class="gc-mono" font-size="9" font-weight="800" fill="#34d399">Redis RL</text>
+      <text x="223" y="92" text-anchor="middle" class="gc-mono" font-size="8" fill="#cbd5e1">2ms Shield</text>
+
+      <rect x="336" y="42" width="90" height="34" rx="6" fill="#0b1d3d" stroke="#38bdf8" stroke-width="1.2" />
+      <text x="381" y="57" text-anchor="middle" class="gc-mono" font-size="9" font-weight="800" fill="#38bdf8">Postgres RLS</text>
+      <text x="381" y="69" text-anchor="middle" class="gc-mono" font-size="8" fill="#10b981">ACID + DPDP</text>
+    </g>
+
+    <!-- Bottom Spec Chips -->
+    <g transform="translate(16, 220)" class="gc-mono" font-size="9.5" font-weight="700">
+      <rect x="0" y="0" width="136" height="28" rx="6" fill="#08142b" stroke="#1e3a5f" />
+      <text x="68" y="18" text-anchor="middle" fill="#38bdf8">14 Cloud/AI Modules</text>
+
+      <rect x="148" y="0" width="142" height="28" rx="6" fill="#08142b" stroke="#1e3a5f" />
+      <text x="219" y="18" text-anchor="middle" fill="#c084fc">Docker + TF + SOW</text>
+
+      <rect x="302" y="0" width="136" height="28" rx="6" fill="#052e16" stroke="#10b981" stroke-opacity="0.5" />
+      <text x="370" y="18" text-anchor="middle" fill="#34d399">1-Click ?bp= Share</text>
+    </g>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- RIGHT CARD: STRAXON CODEFORGE ARENA (/arena)                            -->
+  <!-- ======================================================================= -->
+  <g transform="translate(510, 56)">
+    <rect width="470" height="266" rx="12" fill="url(#gcPanel)" stroke="#1e3a5f" stroke-width="1.4" />
+
+    <!-- Badge & Title -->
+    <rect x="16" y="14" width="174" height="20" rx="10" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.5" stroke-width="1" />
+    <text x="26" y="27.5" class="gc-mono" font-size="9.5" font-weight="800" fill="#34d399">CODEFORGE ARENA // /arena</text>
+    <text x="454" y="28" text-anchor="end" class="gc-mono" font-size="9.5" font-weight="700" fill="#fbbf24">8-IN-1 PRO IDE</text>
+
+    <text x="16" y="56" class="gc-title" font-size="17" fill="#f8fafc">Multi-Language Competitive &amp; SQL Sandbox</text>
+    <text x="16" y="74" class="gc-mono" font-size="10" fill="#94a3b8">LeetCode • GFG • HackerRank • CodeChef ★ • Codeforces ELO • IB</text>
+
+    <!-- Mock Split Terminal / Code Window -->
+    <g transform="translate(16, 86)">
+      <rect width="438" height="120" rx="10" fill="#040814" stroke="#1e3a5f" stroke-width="1" />
+
+      <!-- Code Lines Left -->
+      <text x="14" y="22" class="gc-mono" font-size="9.5" font-weight="700" fill="#38bdf8">def <tspan fill="#f8fafc">solve</tspan>(nums, target):</text>
+      <text x="14" y="38" class="gc-mono" font-size="9.5" fill="#94a3b8">  seen = {}</text>
+      <text x="14" y="54" class="gc-mono" font-size="9.5" fill="#c084fc">  for i, n in enumerate(nums):</text>
+      <text x="14" y="70" class="gc-mono" font-size="9.5" fill="#34d399">    if target - n in seen: return [seen[target-n], i]</text>
+      <text x="14" y="86" class="gc-mono" font-size="9.5" fill="#94a3b8">    seen[n] = i</text>
+      <rect x="14" y="96" width="210" height="14" rx="4" fill="#052e16" stroke="#10b981" stroke-opacity="0.6" />
+      <text x="22" y="106" class="gc-mono" font-size="8.5" font-weight="800" fill="#34d399">✓ ACCEPTED 6/6 • 100 PTS • 0.8ms</text>
+
+      <!-- Right Status Panel inside IDE -->
+      <line x1="290" y1="8" x2="290" y2="112" stroke="#1e293b" stroke-width="1" />
+      <text x="304" y="22" class="gc-mono" font-size="9" font-weight="800" fill="#00f5ff">RUNTIME LANGUAGES</text>
+      <text x="304" y="38" class="gc-mono" font-size="9" fill="#e2e8f0">• TypeScript 5 (Worker)</text>
+      <text x="304" y="53" class="gc-mono" font-size="9" fill="#e2e8f0">• JavaScript ES24</text>
+      <text x="304" y="68" class="gc-mono" font-size="9" fill="#fbbf24">• Python 3 AST Engine</text>
+      <text x="304" y="83" class="gc-mono" font-size="9" fill="#c084fc">• PostgreSQL Relational</text>
+      <rect x="304" y="94" width="120" height="16" rx="4" fill="#172554" stroke="#38bdf8" stroke-opacity="0.5" />
+      <text x="364" y="105" text-anchor="middle" class="gc-mono" font-size="8.5" font-weight="700" fill="#38bdf8">2000ms Loop Shield</text>
+    </g>
+
+    <!-- Bottom Spec Chips -->
+    <g transform="translate(16, 220)" class="gc-mono" font-size="9.5" font-weight="700">
+      <rect x="0" y="0" width="142" height="28" rx="6" fill="#08142b" stroke="#1e3a5f" />
+      <text x="71" y="18" text-anchor="middle" fill="#fbbf24">ELO + Kyu + Stars</text>
+
+      <rect x="154" y="0" width="140" height="28" rx="6" fill="#08142b" stroke="#1e3a5f" />
+      <text x="224" y="18" text-anchor="middle" fill="#00f5ff">Live Step Visualizer</text>
+
+      <rect x="306" y="0" width="132" height="28" rx="6" fill="#1e1b4b" stroke="#a855f7" stroke-opacity="0.5" />
+      <text x="372" y="18" text-anchor="middle" fill="#c084fc">SVG Skill Cert ↗</text>
+    </g>
+  </g>
+</svg>

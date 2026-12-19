@@ -492,8 +492,8 @@
   <!-- Bottom Telemetry HUD Line -->
   <g transform="translate(60, 342)" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#64748b">
     <text x="0" y="0">SYSTEM: <tspan fill="#10b981">OPERATIONAL</tspan></text>
-    <text x="130" y="0">RUNTIME: <tspan fill="#00f5ff">12 GPU ENGINES • SPATIAL 3D CAD</tspan></text>
-    <text x="450" y="0">ONLINE: <tspan fill="#ffb829">straxon.online ↗</tspan></text>
+    <text x="125" y="0">ENGINE: <tspan fill="#00f5ff">GENESIS ARCHITECT • CODEFORGE ARENA • WEBGL r186</tspan></text>
+    <text x="515" y="0">PORTAL: <tspan fill="#ffb829">www.straxon.online ↗</tspan></text>
     <text x="735" y="0">COPYRIGHT © 2026 STRAXONLABS</text>
   </g>
 </svg>

@@ -75,8 +75,8 @@
 
   <!-- Skill 1: Spatial 3D -->
   <g transform="translate(30, 48)">
-    <text x="0" y="10" class="skill-label">01 // SPATIAL 3D &amp; WEBGPU GLSL RAYMARCHING</text>
-    <text x="350" y="10" class="skill-sub">Three.js • R3F • GLSL Shaders • Blender CAD</text>
+    <text x="0" y="10" class="skill-label">01 // SPATIAL 3D, WEBGL r186 &amp; WEBXR AR</text>
+    <text x="415" y="10" class="skill-sub">Three.js • R3F • GLSL • 1:1 AR Planners</text>
     <text x="940" y="10" text-anchor="end" class="skill-pct" fill="#00f5ff">99% [APEX ARCHITECT]</text>
     <rect x="0" y="15" width="940" height="7" rx="3.5" fill="#0c1938" />
     <rect x="0" y="15" width="930" height="7" rx="3.5" fill="url(#cyanFill)" filter="url(#barGlow)" class="skill-bar" />
@@ -84,8 +84,8 @@
 
   <!-- Skill 2: Zero-Trust Defense -->
   <g transform="translate(30, 78)">
-    <text x="0" y="10" class="skill-label">02 // ZERO-TRUST CYBER DEFENSE &amp; DEFENSIVE SOC</text>
-    <text x="350" y="10" class="skill-sub">Isolation Forest EDR • mTLS • OWASP Top-10 • Hardware DRM</text>
+    <text x="0" y="10" class="skill-label">02 // ZERO-TRUST CYBER DEFENSE &amp; DRM</text>
+    <text x="415" y="10" class="skill-sub">Isolation Forest EDR • mTLS • Stego DRM • DPDP</text>
     <text x="940" y="10" text-anchor="end" class="skill-pct" fill="#f43f5e">98% [LEVEL 4 RESEARCH]</text>
     <rect x="0" y="15" width="940" height="7" rx="3.5" fill="#0c1938" />
     <rect x="0" y="15" width="920" height="7" rx="3.5" fill="url(#roseFill)" filter="url(#barGlow)" class="skill-bar" />
@@ -93,26 +93,26 @@
 
   <!-- Skill 3: Autonomous AI -->
   <g transform="translate(30, 108)">
-    <text x="0" y="10" class="skill-label">03 // AUTONOMOUS AI SWARMS &amp; NEURAL VECTOR RAG</text>
-    <text x="350" y="10" class="skill-sub">WebLLM On-Device • TF-IDF Cosine RAG • ChromaDB • OpenAI</text>
+    <text x="0" y="10" class="skill-label">03 // AUTONOMOUS AI &amp; VECTOR RAG MESH</text>
+    <text x="415" y="10" class="skill-sub">WebLLM • pgvector RAG • Multi-Agent Swarms</text>
     <text x="940" y="10" text-anchor="end" class="skill-pct" fill="#a855f7">97% [SWARM ENGINEER]</text>
     <rect x="0" y="15" width="940" height="7" rx="3.5" fill="#0c1938" />
     <rect x="0" y="15" width="910" height="7" rx="3.5" fill="url(#purpleFill)" filter="url(#barGlow)" class="skill-bar" />
   </g>
 
-  <!-- Skill 4: Distributed Edge -->
+  <!-- Skill 4: Distributed Edge & Simulators -->
   <g transform="translate(30, 138)">
-    <text x="0" y="10" class="skill-label">04 // DISTRIBUTED EDGE &amp; SERVERLESS ANYCAST MESH</text>
-    <text x="350" y="10" class="skill-sub">Cloudflare Workers • Vercel Edge • Bun • Docker • Redis</text>
+    <text x="0" y="10" class="skill-label">04 // GENESIS DAG ENGINE &amp; EDGE WORKERS</text>
+    <text x="415" y="10" class="skill-sub">Cloudflare • Web Workers • Docker • Terraform</text>
     <text x="940" y="10" text-anchor="end" class="skill-pct" fill="#10b981">99% [SUB-40MS GLOBAL]</text>
     <rect x="0" y="15" width="940" height="7" rx="3.5" fill="#0c1938" />
     <rect x="0" y="15" width="930" height="7" rx="3.5" fill="url(#greenFill)" filter="url(#barGlow)" class="skill-bar" />
   </g>
 
-  <!-- Skill 5: Full-Stack Platforms -->
+  <!-- Skill 5: Full-Stack Platforms & Sandboxes -->
   <g transform="translate(30, 168)">
-    <text x="0" y="10" class="skill-label">05 // FULL-STACK SOVEREIGN PLATFORMS &amp; RUNTIMES</text>
-    <text x="350" y="10" class="skill-sub">TypeScript 5.8 • React 19 • Python 3.12 • Go • PostgreSQL</text>
+    <text x="0" y="10" class="skill-label">05 // FULL-STACK PLATFORMS &amp; SQL/AST IDES</text>
+    <text x="415" y="10" class="skill-sub">TypeScript 5 • React 18 • Python 3 • PostgreSQL</text>
     <text x="940" y="10" text-anchor="end" class="skill-pct" fill="#f59e0b">100% [SOVEREIGN CITADEL]</text>
     <rect x="0" y="15" width="940" height="7" rx="3.5" fill="#0c1938" />
     <rect x="0" y="15" width="940" height="7" rx="3.5" fill="url(#amberFill)" filter="url(#barGlow)" class="skill-bar" />

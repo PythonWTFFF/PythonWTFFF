@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="100%" height="auto" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <linearGradient id="spBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030612" />
+      <stop offset="100%" stop-color="#08122b" />
+    </linearGradient>
+    <linearGradient id="spCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1b38" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#050b18" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="spHead" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5ff" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes spPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.85); }
+    }
+    .sp-live { animation: spPulse 2s ease-in-out infinite; }
+    .sp-title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-weight: 900; }
+    .sp-mono { font-family: 'JetBrains Mono', 'Fira Code', monospace; }
+  </style>
+
+  <rect x="2" y="2" width="996" height="316" rx="16" fill="url(#spBg)" stroke="#1e3a5f" stroke-width="1.5" />
+
+  <!-- Top Bar -->
+  <text x="24" y="30" class="sp-mono" font-size="11.5" font-weight="800" letter-spacing="1.6px" fill="url(#spHead)">
+    LIVE PRODUCTION SYSTEMS // REAL-WORLD COMMERCIAL &amp; SPATIAL DEPLOYMENTS
+  </text>
+  <text x="976" y="30" text-anchor="end" class="sp-mono" font-size="10.5" fill="#10b981">5.0 ★ GOOGLE VERIFIED (48+ REVIEWS)</text>
+  <line x1="20" y1="44" x2="980" y2="44" stroke="#1e293b" stroke-width="1.2" />
+
+  <!-- Card 1: StraxonLabs Platform -->
+  <g transform="translate(20, 58)">
+    <rect width="472" height="114" rx="10" fill="url(#spCard)" stroke="#00f5ff" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#00f5ff" />
+    <circle cx="24" cy="22" r="4" fill="#10b981" class="sp-live" />
+    <text x="36" y="26" class="sp-title" font-size="14.5" fill="#f8fafc">StraxonLabs Sovereign OS</text>
+    <text x="456" y="25" text-anchor="end" class="sp-mono" font-size="9.5" font-weight="700" fill="#00f5ff">www.straxon.online ↗</text>
+    <text x="20" y="50" class="sp-mono" font-size="10" fill="#cbd5e1">Genesis Visual Architect • CodeForge 8-in-1 IDE • Web Crypto Lab</text>
+    <text x="20" y="68" class="sp-mono" font-size="10" fill="#94a3b8">36 Sovereign ONS Modules • RevenueOS GST/UPI • WebGPU AI</text>
+    <rect x="20" y="82" width="110" height="20" rx="5" fill="#082f49" />
+    <text x="75" y="95.5" text-anchor="middle" class="sp-mono" font-size="8.5" font-weight="700" fill="#38bdf8">React 18 + TS</text>
+    <rect x="138" y="82" width="128" height="20" rx="5" fill="#2e1065" />
+    <text x="202" y="95.5" text-anchor="middle" class="sp-mono" font-size="8.5" font-weight="700" fill="#c084fc">Three.js + Workers</text>
+    <rect x="274" y="82" width="110" height="20" rx="5" fill="#052e16" />
+    <text x="329" y="95.5" text-anchor="middle" class="sp-mono" font-size="8.5" font-weight="700" fill="#34d399">112 Tests Pass</text>
+  </g>
+
+  <!-- Card 2: Straxon Furnitures & Decor / Vriksha Botanica -->
+  <g transform="translate(508, 58)">
+    <rect width="472" height="114" rx="10" fill="url(#spCard)" stroke="#f59e0b" stroke-opacity="0.5" stroke-width="1.2" />
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#f59e0b" />
+    <circle cx="24" cy="22" r="4" fill="#fbbf24" class="sp-live" />
+    <text x="36" y="26" class="sp-title" font-size="14.5" fill="#f8fafc">Furnitures &amp; Vriksha Botanica</text>
+    <text x="456" y="25" text-anchor="end" class="sp-mono" font-size="9.5" font-weight="700" fill="#fbbf24">darul-interior.vercel.app ↗</text>
+    <text x="20" y="50" class="sp-mono" font-size="10" fill="#cbd5e1">100-Yr Seasoned Teak Woodcraft • 32" Doorway Clearance Audit</text>
+    <text x="20" y="68" class="sp-mono" font-size="10" fill="#94a3b8">WebGL r186 3D Room Studio • 1:1 WebXR AR • 2D Balcony BOM</text>
+    <rect x="20" y="82" width="118" height="20" rx="5" fill="#451a03" />
+    <text x="79" y="95.5" text-anchor="middle" class="sp-mono" font-size="8.5" font-weight="700" fill="#fbbf24">Next.js App Router</text>
+    <rect x="146" y="82" width="122" height="20" rx="5" fill="#082f49" />
+    <text x="207" y="95.5" text-anchor="middle" class="sp-mono" font-size="8.5" font-weight="700" fill="#38bdf8">WebGL r186 + AR</text>
+    <rect x="276" y="82" width="112" height="20" rx="5" fill="#052e16" />
+    <text x="332" y="95.5" text-anchor="middle" class="sp-mono" font-size="8.5" font-weight="700" fill="#34d399">Dual-Realm PWA</text>
+  </g>
+
+  <!-- Card 3: KshatraCode Hardware DRM -->
+  <g transform="translate(20, 186)">
+    <rect width="472" height="114" rx="10" fill="url(#spCard)" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#a855f7" />
+    <circle cx="24" cy="22" r="4" fill="#c084fc" class="sp-live" />
+    <text x="36" y="26" class="sp-title" font-size="14.5" fill="#f8fafc">KshatraCode Hardware DRM</text>
+    <text x="456" y="25" text-anchor="end" class="sp-mono" font-size="9.5" font-weight="700" fill="#c084fc">kshatracode.onrender ↗</text>
+    <text x="20" y="50" class="sp-mono" font-size="10" fill="#cbd5e1">Canvas &amp; WebGL Hardware Fingerprinting • Anti-Tamper Hooks</text>
+    <text x="20" y="68" class="sp-mono" font-size="10" fill="#94a3b8">Dynamic Steganographic Watermarks • Encrypted HLS Streaming</text>
+    <rect x="20" y="82" width="120" height="20" rx="5" fill="#2e1065" />
+    <text x="80" y="95.5" text-anchor="middle" class="sp-mono" font-size="8.5" font-weight="700" fill="#c084fc">Hardware Device DRM</text>
+    <rect x="148" y="82" width="126" height="20" rx="5" fill="#082f49" />
+    <text x="211" y="95.5" text-anchor="middle" class="sp-mono" font-size="8.5" font-weight="700" fill="#38bdf8">Steganography</text>
+    <rect x="282" y="82" width="108" height="20" rx="5" fill="#052e16" />
+    <text x="336" y="95.5" text-anchor="middle" class="sp-mono" font-size="8.5" font-weight="700" fill="#34d399">Zero Piracy</text>
+  </g>
+
+  <!-- Card 4: W Neural OS & Straxon Cyber SOC -->
+  <g transform="translate(508, 186)">
+    <rect width="472" height="114" rx="10" fill="url(#spCard)" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#10b981" />
+    <circle cx="24" cy="22" r="4" fill="#34d399" class="sp-live" />
+    <text x="36" y="26" class="sp-title" font-size="14.5" fill="#f8fafc">W Neural OS &amp; Cyber SOC</text>
+    <text x="456" y="25" text-anchor="end" class="sp-mono" font-size="9.5" font-weight="700" fill="#34d399">Edge Workers Live ↗</text>
+    <text x="20" y="50" class="sp-mono" font-size="10" fill="#cbd5e1">Multi-Agent Vector RAG Swarms • WebLLM On-Device AI Mesh</text>
+    <text x="20" y="68" class="sp-mono" font-size="10" fill="#94a3b8">Isolation Forest ML EDR Anomaly • mTLS &amp; Live Threat Radar</text>
+    <rect x="20" y="82" width="128" height="20" rx="5" fill="#052e16" />
+    <text x="84" y="95.5" text-anchor="middle" class="sp-mono" font-size="8.5" font-weight="700" fill="#34d399">Cloudflare Anycast</text>
+    <rect x="156" y="82" width="116" height="20" rx="5" fill="#082f49" />
+    <text x="214" y="95.5" text-anchor="middle" class="sp-mono" font-size="8.5" font-weight="700" fill="#38bdf8">Vector RAG / AI</text>
+    <rect x="280" y="82" width="114" height="20" rx="5" fill="#4c0519" />
+    <text x="337" y="95.5" text-anchor="middle" class="sp-mono" font-size="8.5" font-weight="700" fill="#fb7185">Zero-Trust SOC</text>
+  </g>
+</svg>
